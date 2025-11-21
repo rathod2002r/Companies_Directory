@@ -1,0 +1,12 @@
+[
+  {"id":1,"name":"Astra Labs","industry":"SaaS","location":"Pune, India","employees":120,"website":"https://astralabs.example"},
+  {"id":2,"name":"BrightByte Solutions","industry":"Fintech","location":"Bengaluru, India","employees":55,"website":"https://brightbyte.example"},
+  {"id":3,"name":"Cedar Health","industry":"Healthcare","location":"Mumbai, India","employees":310,"website":"https://cedarhealth.example"},
+  {"id":4,"name":"Delta Design Co","industry":"Design","location":"Pune, India","employees":22,"website":"https://deltadesign.example"},
+  {"id":5,"name":"Echo Robotics","industry":"Robotics","location":"Chennai, India","employees":150,"website":"https://echorobotics.example"},
+  {"id":6,"name":"Flux Media","industry":"Media","location":"Mumbai, India","employees":48,"website":"https://fluxmedia.example"},
+  {"id":7,"name":"GlobeX Logistics","industry":"Logistics","location":"Delhi, India","employees":400,"website":"https://globex.example"},
+  {"id":8,"name":"Halo Energy","industry":"Energy","location":"Hyderabad, India","employees":90,"website":"https://haloenergy.example"},
+  {"id":9,"name":"Ignite AI","industry":"AI/ML","location":"Bengaluru, India","employees":200,"website":"https://igniteai.example"},
+  {"id":10,"name":"Juno Education","industry":"EdTech","location":"Pune, India","employees":60,"website":"https://junoedu.example"}
+]
